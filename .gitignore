@@ -1,0 +1,38 @@
+# Environment
+.env
+.env.*
+*.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large data files (not needed in repo — provided separately)
+candidates.jsonl
+candidates.jsonl.gz
+
+# macOS extracted archive artifacts
+__MACOSX/
+
+# Original hackathon bundle (nested zip artifacts)
+[PUB] India_runs_data_and_ai_challenge/
+
+# Test/scratch outputs
+sample_output.csv
