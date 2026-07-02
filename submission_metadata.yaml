@@ -1,0 +1,79 @@
+# Redrob Hackathon — Submission Metadata
+# Mirroring the template from submission_metadata_template.yaml
+
+# ============================================================================
+# Team identity
+# ============================================================================
+team_name: "CHANGE_ME"  # Replace with your registered team name
+
+primary_contact:
+  name: "CHANGE_ME"
+  email: "CHANGE_ME@example.com"
+  phone: "+91-XXXXXXXXXX"
+
+team_members:
+  - name: "CHANGE_ME"
+    email: "CHANGE_ME@example.com"
+    role: "ML Engineer"
+
+# ============================================================================
+# Code and reproducibility
+# ============================================================================
+github_repo: "https://github.com/CHANGE_ME/redrob-hackathon"
+
+sandbox_link: "https://huggingface.co/spaces/CHANGE_ME/redrob-ranker"
+
+reproduce_command: "python rank.py --candidates ./candidates.jsonl --out ./submission.csv"
+
+# ============================================================================
+# Compute environment
+# ============================================================================
+compute:
+  platform: "Windows PC"
+  cpu_cores: 8
+  ram_gb: 16
+  python_version: "3.14"
+  os: "Windows 11"
+  uses_gpu_for_inference: false
+  has_network_during_ranking: false
+  pre_computation_required: false
+  pre_computation_time_minutes: 0
+
+# ============================================================================
+# AI tools declaration
+# ============================================================================
+ai_tools_used:
+  - "Claude"
+
+ai_usage_summary: |
+  Used Claude (via Antigravity IDE) for code generation and architecture discussion.
+  The scoring logic, feature extraction, and JD analysis were designed through
+  careful reading of the hackathon documents and encoded as structured rules.
+  No candidate data was sent to any LLM. The ranking pipeline uses only Python
+  standard library with no external API calls.
+
+# ============================================================================
+# Approach summary
+# ============================================================================
+methodology_summary: |
+  Rule-based multi-signal ranker with explicit honeypot detection. Six weighted
+  scoring components: title/role match (25%), skills coverage with trust
+  verification (25%), experience-band fit (15%), career trajectory quality
+  including consulting-only and job-hopping detection (15%), behavioral signal
+  multipliers from Redrob platform data (15%), and location/logistics (5%).
+  The title component is the decisive defense against keyword-stuffer traps;
+  career history description analysis catches candidates with AI work under
+  non-AI titles. Behavioral signals (recency, response rate, interview
+  completion) act as availability multipliers. Honeypot candidates are detected
+  via impossible profile patterns (expert skills with 0 duration, career
+  duration mismatches). Runtime: ~13 seconds for 100K candidates on CPU.
+
+# ============================================================================
+# Declarations
+# ============================================================================
+declarations:
+  read_submission_spec: true
+  code_is_original_work: true
+  no_collusion: true
+  honeypot_check_done: true
+  reproduction_tested: true

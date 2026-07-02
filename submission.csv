@@ -1,0 +1,101 @@
+candidate_id,rank,score,reasoning
+CAND_0081846,1,0.9465,"Lead AI Engineer with 6.7 years experience; has critical skills: elasticsearch, embeddings, information retrieval; production AI/ML deployment experience; India-based (Jaipur, Rajasthan)"
+CAND_0018499,2,0.9405,"Senior Machine Learning Engineer with 7.2 years experience; has critical skills: embeddings, information retrieval, milvus; production AI/ML deployment experience; based in Noida, Uttar Pradesh (preferred location)"
+CAND_0077337,3,0.9270,"Staff Machine Learning Engineer with 7.0 years experience; has critical skills: information retrieval, opensearch, pinecone; production AI/ML deployment experience; India-based (Kochi, Kerala)"
+CAND_0041669,4,0.9250,"Recommendation Systems Engineer with 8.0 years experience; has critical skills: faiss, information retrieval, milvus; production AI/ML deployment experience; based in Noida, Uttar Pradesh (preferred location)"
+CAND_0071974,5,0.9205,"Senior AI Engineer with 7.8 years experience; has critical skills: elasticsearch, embeddings, information retrieval; production AI/ML deployment experience; India-based (Vizag, Andhra Pradesh)"
+CAND_0002025,6,0.9200,"Senior AI Engineer with 5.9 years experience; has critical skills: faiss, nlp, opensearch; production AI/ML deployment experience; India-based (Trivandrum, Kerala)"
+CAND_0046525,7,0.9135,"Senior Machine Learning Engineer with 6.1 years experience; has critical skills: elasticsearch, information retrieval, nlp; production AI/ML deployment experience; based in Pune, Maharashtra (preferred location)"
+CAND_0011162,8,0.9090,"Recommendation Systems Engineer with 5.8 years experience; has critical skills: embeddings, faiss, milvus; production AI/ML deployment experience; India-based (Coimbatore, Tamil Nadu)"
+CAND_0007009,9,0.9080,"Recommendation Systems Engineer with 7.9 years experience; has critical skills: embeddings, opensearch, sentence transformers; production AI/ML deployment experience; based in Noida, Uttar Pradesh (preferred location)"
+CAND_0076163,10,0.9080,"NLP Engineer with 6.9 years experience; has critical skills: elasticsearch, opensearch, semantic search; production AI/ML deployment experience; India-based (Chandigarh, Chandigarh)"
+CAND_0064326,11,0.9015,"Search Engineer with 7.6 years experience; has critical skills: milvus, rag, semantic search; production AI/ML deployment experience"
+CAND_0030031,12,0.8990,"AI Engineer with 5.7 years experience; has critical skills: information retrieval, milvus, nlp; production AI/ML deployment experience"
+CAND_0062247,13,0.8950,"AI Engineer with 7.3 years experience; has critical skills: information retrieval, pinecone, qdrant; production AI/ML deployment experience"
+CAND_0011687,14,0.8940,"Senior NLP Engineer with 7.8 years experience; has critical skills: embeddings, faiss, opensearch; production AI/ML deployment experience"
+CAND_0083307,15,0.8930,"Search Engineer with 7.8 years experience; has critical skills: embeddings, pinecone, semantic search; production AI/ML deployment experience. Concern: 120-day notice period"
+CAND_0008425,16,0.8925,"Senior NLP Engineer with 7.8 years experience; has critical skills: information retrieval, nlp, qdrant; production AI/ML deployment experience"
+CAND_0072660,17,0.8895,"Machine Learning Engineer with 7.1 years experience; has critical skills: elasticsearch, faiss, information retrieval; production AI/ML deployment experience. Concern: located in Berlin (outside India)"
+CAND_0018549,18,0.8885,"Recommendation Systems Engineer with 6.8 years experience; has critical skills: elasticsearch, milvus, opensearch; production AI/ML deployment experience"
+CAND_0046064,19,0.8865,"Senior NLP Engineer with 8.9 years experience; has critical skills: elasticsearch, opensearch, pinecone; production AI/ML deployment experience"
+CAND_0050876,20,0.8860,"Applied ML Engineer with 6.0 years experience; has critical skills: faiss, opensearch, qdrant; production AI/ML deployment experience"
+CAND_0068811,21,0.8850,"Applied ML Engineer with 8.0 years experience; has critical skills: embeddings, opensearch, pinecone; production AI/ML deployment experience"
+CAND_0043228,22,0.8845,"Applied ML Engineer with 6.8 years experience; has critical skills: nlp, opensearch, sentence transformers; production AI/ML deployment experience"
+CAND_0042029,23,0.8815,"Senior Data Scientist with 6.5 years experience; has critical skills: elasticsearch, embeddings, nlp; production AI/ML deployment experience"
+CAND_0005260,24,0.8810,"Senior NLP Engineer with 5.2 years experience; has critical skills: embeddings, information retrieval, nlp; production AI/ML deployment experience"
+CAND_0086022,25,0.8805,"Senior Applied Scientist with 5.3 years experience; has critical skills: elasticsearch, embeddings, nlp; production AI/ML deployment experience"
+CAND_0045250,26,0.8800,"Applied ML Engineer with 6.6 years experience; has critical skills: embeddings, milvus, nlp; production AI/ML deployment experience"
+CAND_0088025,27,0.8790,"Staff Machine Learning Engineer with 8.6 years experience; has critical skills: elasticsearch, nlp, pinecone; production AI/ML deployment experience"
+CAND_0006418,28,0.8785,"Machine Learning Engineer with 5.7 years experience; has critical skills: elasticsearch, embeddings, opensearch; production AI/ML deployment experience"
+CAND_0044855,29,0.8780,"Senior Data Scientist with 6.6 years experience; has critical skills: embeddings, information retrieval, nlp; production AI/ML deployment experience"
+CAND_0079387,30,0.8775,"AI Engineer with 6.9 years experience; has critical skills: opensearch, sentence transformers, vector search; production AI/ML deployment experience"
+CAND_0070398,31,0.8765,"Machine Learning Engineer with 7.2 years experience; has critical skills: embeddings, faiss, information retrieval. 120-day notice period"
+CAND_0095528,32,0.8760,"Senior Data Scientist with 5.3 years experience; has critical skills: elasticsearch, opensearch, qdrant"
+CAND_0052328,33,0.8750,"Recommendation Systems Engineer with 6.5 years experience; has critical skills: opensearch, sentence transformers, vector search"
+CAND_0087630,34,0.8740,"AI Engineer with 7.2 years experience; has critical skills: elasticsearch, embeddings, nlp"
+CAND_0027691,35,0.8715,"NLP Engineer with 6.5 years experience; has critical skills: embeddings, semantic search, weaviate"
+CAND_0073982,36,0.8715,"Data Scientist with 7.0 years experience; has critical skills: elasticsearch, faiss, qdrant"
+CAND_0020877,37,0.8700,"Applied ML Engineer with 5.1 years experience; has critical skills: elasticsearch, information retrieval, milvus"
+CAND_0051630,38,0.8700,"Machine Learning Engineer with 6.0 years experience; has critical skills: elasticsearch, embeddings, information retrieval"
+CAND_0046353,39,0.8695,"ML Engineer with 6.4 years experience; has critical skills: faiss, nlp, qdrant. 120-day notice period"
+CAND_0066999,40,0.8695,"Recommendation Systems Engineer with 5.9 years experience; has critical skills: embeddings, faiss, information retrieval"
+CAND_0030784,41,0.8685,"Data Scientist with 4.4 years experience; has critical skills: embeddings, pinecone, rag"
+CAND_0068351,42,0.8675,"Lead AI Engineer with 6.4 years experience; has critical skills: elasticsearch, nlp, qdrant"
+CAND_0006557,43,0.8670,"NLP Engineer with 7.9 years experience; has critical skills: elasticsearch, faiss, information retrieval. 120-day notice period"
+CAND_0096172,44,0.8660,"NLP Engineer with 5.2 years experience; has critical skills: elasticsearch, opensearch, qdrant"
+CAND_0015578,45,0.8655,"AI Engineer with 5.4 years experience; has critical skills: embeddings, faiss, nlp"
+CAND_0010257,46,0.8650,"Senior Data Scientist with 6.5 years experience; has critical skills: milvus, opensearch, qdrant. 120-day notice period"
+CAND_0074735,47,0.8645,"Applied ML Engineer with 5.5 years experience; has critical skills: elasticsearch, information retrieval, rag"
+CAND_0080766,48,0.8645,"Staff Machine Learning Engineer with 8.8 years experience; has critical skills: elasticsearch, milvus, natural language processing"
+CAND_0036184,49,0.8640,"Recommendation Systems Engineer with 6.0 years experience; has critical skills: embeddings, faiss, pinecone"
+CAND_0008978,50,0.8635,"Junior ML Engineer with 6.7 years experience; has critical skills: elasticsearch, embeddings, faiss"
+CAND_0039383,51,0.8630,"Applied ML Engineer with 7.1 years experience; has critical skills: elasticsearch, faiss, nlp"
+CAND_0042506,52,0.8625,"Search Engineer with 4.2 years experience; has critical skills: faiss, information retrieval, milvus"
+CAND_0075574,53,0.8625,"Machine Learning Engineer with 5.7 years experience; has critical skills: elasticsearch, opensearch, qdrant"
+CAND_0047721,54,0.8620,"Senior Data Scientist with 7.0 years experience; has critical skills: faiss, information retrieval, milvus"
+CAND_0052682,55,0.8620,"NLP Engineer with 6.6 years experience; has critical skills: embeddings, faiss, semantic search"
+CAND_0044222,56,0.8605,"AI Engineer with 7.7 years experience; has critical skills: nlp, opensearch, qdrant"
+CAND_0061265,57,0.8600,"Recommendation Systems Engineer with 6.6 years experience; has critical skills: embeddings, milvus, qdrant. 120-day notice period"
+CAND_0000031,58,0.8595,"Recommendation Systems Engineer with 6.0 years experience; has critical skills: embeddings, faiss, information retrieval. short avg tenure (18 months)"
+CAND_0029367,59,0.8575,"Senior Data Scientist with 5.7 years experience; has critical skills: faiss, nlp, pinecone"
+CAND_0099806,60,0.8575,"AI Engineer with 4.6 years experience; has critical skills: elasticsearch, embeddings, faiss"
+CAND_0005649,61,0.8565,Senior Data Scientist with 7.4 years  -  limited alignment with JD requirements
+CAND_0074225,62,0.8560,120-day notice period. Positives: Machine Learning Engineer with 4.3 years experience
+CAND_0086151,63,0.8560,120-day notice period. Positives: Recommendation Systems Engineer with 7.7 years experience
+CAND_0049538,64,0.8555,Applied ML Engineer with 5.8 years  -  limited alignment with JD requirements
+CAND_0096142,65,0.8550,120-day notice period. Positives: Applied ML Engineer with 5.0 years experience
+CAND_0037944,66,0.8540,Senior Data Scientist with 4.9 years  -  limited alignment with JD requirements
+CAND_0009691,67,0.8535,120-day notice period. Positives: Applied ML Engineer with 6.2 years experience
+CAND_0055905,68,0.8535,located in London (outside India). Positives: Senior Machine Learning Engineer with 8.1 years experience
+CAND_0064904,69,0.8530,AI Engineer with 4.9 years  -  limited alignment with JD requirements
+CAND_0065514,70,0.8530,ML Engineer with 6.6 years  -  limited alignment with JD requirements
+CAND_0017960,71,0.8500,Recommendation Systems Engineer with 7.7 years  -  limited alignment with JD requirements
+CAND_0039754,72,0.8490,16.2 years  -  may be over-senior for this role. Positives: Senior Applied Scientist with 16.2 years experience
+CAND_0071939,73,0.8490,Data Scientist with 6.4 years  -  limited alignment with JD requirements
+CAND_0040200,74,0.8480,AI Research Engineer with 5.5 years  -  limited alignment with JD requirements
+CAND_0008239,75,0.8475,AI Engineer with 4.0 years  -  limited alignment with JD requirements
+CAND_0050454,76,0.8465,AI Engineer with 6.8 years  -  limited alignment with JD requirements
+CAND_0033861,77,0.8455,Senior NLP Engineer with 8.0 years  -  limited alignment with JD requirements
+CAND_0048558,78,0.8455,Data Scientist with 6.7 years  -  limited alignment with JD requirements
+CAND_0083852,79,0.8455,Data Scientist with 6.0 years  -  limited alignment with JD requirements
+CAND_0089552,80,0.8455,120-day notice period. Positives: Machine Learning Engineer with 6.0 years experience
+CAND_0077285,81,0.8445,Recommendation Systems Engineer with 5.5 years  -  limited alignment with JD requirements
+CAND_0091909,82,0.8440,Machine Learning Engineer with 6.9 years  -  limited alignment with JD requirements
+CAND_0099401,83,0.8440,NLP Engineer with 7.7 years  -  limited alignment with JD requirements
+CAND_0043860,84,0.8435,Junior ML Engineer with 6.1 years  -  limited alignment with JD requirements
+CAND_0072688,85,0.8435,Data Scientist with 6.9 years  -  limited alignment with JD requirements
+CAND_0037566,86,0.8430,Machine Learning Engineer with 6.9 years  -  limited alignment with JD requirements
+CAND_0014440,87,0.8425,Recommendation Systems Engineer with 6.4 years  -  limited alignment with JD requirements
+CAND_0081686,88,0.8425,located in Austin (outside India). Positives: Search Engineer with 6.0 years experience
+CAND_0030946,89,0.8415,Junior ML Engineer with 6.7 years  -  limited alignment with JD requirements
+CAND_0098780,90,0.8410,AI Research Engineer with 5.9 years  -  limited alignment with JD requirements
+CAND_0027801,91,0.8400,120-day notice period. Positives: NLP Engineer with 7.4 years experience
+CAND_0010541,92,0.8395,AI Research Engineer with 6.2 years  -  limited alignment with JD requirements
+CAND_0019159,93,0.8395,located in Seattle (outside India). Positives: ML Engineer with 6.1 years experience
+CAND_0037160,94,0.8395,Data Scientist with 6.0 years  -  limited alignment with JD requirements
+CAND_0028793,95,0.8385,120-day notice period. Positives: Search Engineer with 7.2 years experience
+CAND_0032216,96,0.8370,ML Engineer with 6.1 years  -  limited alignment with JD requirements
+CAND_0015528,97,0.8365,Applied ML Engineer with 7.4 years  -  limited alignment with JD requirements
+CAND_0007052,98,0.8360,ML Engineer with 6.5 years  -  limited alignment with JD requirements
+CAND_0051292,99,0.8360,Applied ML Engineer with 5.2 years  -  limited alignment with JD requirements
+CAND_0057563,100,0.8360,NLP Engineer with 6.8 years  -  limited alignment with JD requirements
