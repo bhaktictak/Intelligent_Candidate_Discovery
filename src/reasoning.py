@@ -130,13 +130,19 @@ def generate_reasoning(f: dict, score_result: dict, rank: int) -> str:
         if concerns:
             reasoning += ". " + "; ".join(concerns[:2])
     else:
-        # Lower ranked — lead with gaps
-        if concerns:
+        # Ranks 61-100 — still top-100, so these are good candidates
+        if strengths and concerns:
+            reasoning = "; ".join(strengths[:2])
+            reasoning += ". " + "; ".join(concerns[:2])
+        elif strengths:
+            reasoning = "; ".join(strengths[:3])
+        elif concerns:
             reasoning = "; ".join(concerns[:3])
-            if strengths:
-                reasoning += f". Positives: {strengths[0]}"
         else:
-            reasoning = f"{title} with {yoe:.1f} years — limited alignment with JD requirements"
+            reasoning = (
+                f"{title} with {yoe:.1f} years experience; "
+                f"ranked {rank}/100 based on overall fit scoring"
+            )
 
     # Ensure reasoning is non-empty and reasonably sized
     if not reasoning.strip():
